@@ -1,0 +1,1266 @@
+{
+  "meta": {
+    "version": "1.0",
+    "scanned_at": "2026-08-21",
+    "taxonomy": "references/taxonomy.md",
+    "builtin_market_status": "SeaWork 内置推荐市场(BuiltinMarket)搜 造价/定额/组价=0，清单=38条但全是 checklist 非工程量清单；造价类垂直技能全部在第三方 SkillHub 社区商店(skillhub.cn，中文，2.2万+技能)这个互联网商店里。已确认可安装并入库的 SkillHub 造价技能：@hongnan/shenji-audit-team(工程造价审计AI助手)、@user_23ecf243/zjagent(造价师智能体框架)，及 SkillHub 社区源 boq-cleaner/蜜獾造价。另有社区流传的一批技能名(招标控制价编制辅助/结算审计复核/EPC造价审查/变更签证复核/危大方案审查/监理月报生成)只有名字无 URL/安装命令，按硬规则未编造入库，需用户给链接核验。",
+    "sources_scanned": [
+      "skillsbot",
+      "skillsmp",
+      "ddc",
+      "claudskills",
+      "openskillindex",
+      "clawhub",
+      "builtin",
+      "skillhub"
+    ]
+  },
+  "items": [
+    {
+      "id": "costing-master",
+      "name": "costing-master 中国造价实务助手",
+      "source": "skillsmp",
+      "url": "https://skillsmp.com/creators/jayden-lg/costing-master",
+      "install": "源仓库 github/jayden-lg/costing-master，按页面提示克隆后放入 skills 目录",
+      "install_verified": false,
+      "stage": [
+        "招标清单",
+        "施工管控",
+        "结算审计"
+      ],
+      "action": [
+        "审核",
+        "组价",
+        "编标"
+      ],
+      "major": [
+        "土建结构",
+        "安装机电",
+        "市政交通",
+        "装饰园林"
+      ],
+      "tech": [
+        "文档解析"
+      ],
+      "fit": "国标2024",
+      "heat": 29,
+      "heat_unit": "stars",
+      "updated": "2026-05-27",
+      "note": "全场景最对口的一条：以 GB/T 50500-2024 为基准做清单特征与漏项检查、结算审核、变更签证、材料价差、投标报价与清标，输出可复核台账和补资料清单。缺点是单人维护、star 少。"
+    },
+    {
+      "id": "weide-cost-assistant",
+      "name": "玮德工程造价助手",
+      "source": "skillsbot",
+      "url": "https://www.skillsbot.cn/category/199",
+      "install": "SkillsBot 页面点安装或调 API",
+      "install_verified": false,
+      "stage": [
+        "招标清单",
+        "结算审计"
+      ],
+      "action": [
+        "组价",
+        "询价",
+        "审核"
+      ],
+      "major": [
+        "土建结构",
+        "安装机电",
+        "市政交通",
+        "装饰园林"
+      ],
+      "tech": [
+        "定额RAG"
+      ],
+      "fit": "省级定额",
+      "heat": 6,
+      "heat_unit": "installs",
+      "updated": null,
+      "note": "广东省口径：定额套用与换算、清单编制(GB/T 50500-2024)、清单编码、信息价、计价争议、定额解释勘误。江苏项目用不了知识库，只能借流程。页面上有 5 个重复版本，装最新那个。"
+    },
+    {
+      "id": "quantity-takeoff-calculator",
+      "name": "工程量计算器",
+      "source": "skillsbot",
+      "url": "https://www.skillsbot.cn/category/199",
+      "install": "SkillsBot 页面点安装或调 API",
+      "install_verified": false,
+      "stage": [
+        "决策概算",
+        "招标清单"
+      ],
+      "action": [
+        "算量"
+      ],
+      "major": [
+        "土建结构",
+        "BIM通用"
+      ],
+      "tech": [
+        "文档解析"
+      ],
+      "fit": "未知",
+      "heat": 34,
+      "heat_unit": "installs",
+      "updated": null,
+      "note": "从图纸或 BIM 模型算混凝土体积、钢筋重量、土方量，支持单位换算和损耗系数。土建向，机电基本用不上。"
+    },
+    {
+      "id": "cost-database-interface",
+      "name": "工程造价数据库接口",
+      "source": "skillsbot",
+      "url": "https://www.skillsbot.cn/category/199",
+      "install": "SkillsBot 页面点安装或调 API",
+      "install_verified": false,
+      "stage": [
+        "决策概算",
+        "招标清单"
+      ],
+      "action": [
+        "组价",
+        "询价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "定额RAG",
+        "价格预测"
+      ],
+      "fit": "海外体系",
+      "heat": 22,
+      "heat_unit": "installs",
+      "updated": null,
+      "note": "查 RS Means 类造价库：单位成本、班组生产率、设备费率、材料价格，带地区和时间调整。数据是境外口径，价值在于接口设计范式，可仿它接江苏信息价。"
+    },
+    {
+      "id": "zhuangxiu-baojia-shenhe",
+      "name": "装修报价审核专家",
+      "source": "skillsbot",
+      "url": "https://www.skillsbot.cn/category/199",
+      "install": "SkillsBot 页面点安装或调 API",
+      "install_verified": false,
+      "stage": [
+        "招标清单",
+        "结算审计"
+      ],
+      "action": [
+        "审核"
+      ],
+      "major": [
+        "装饰园林"
+      ],
+      "tech": [],
+      "fit": "未知",
+      "heat": 1,
+      "heat_unit": "installs",
+      "updated": null,
+      "note": "面向业主的装修报价单避坑：识别单价猫腻、隐形消费、半包全包差异。To C 向，专业项目参考价值有限。"
+    },
+    {
+      "id": "cpm-schedule-generator",
+      "name": "CPM 进度计划生成器",
+      "source": "skillsbot",
+      "url": "https://www.skillsbot.cn/category/199",
+      "install": "SkillsBot 页面点安装或调 API",
+      "install_verified": false,
+      "stage": [
+        "施工管控"
+      ],
+      "action": [
+        "编标"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [],
+      "fit": "未知",
+      "heat": 7,
+      "heat_unit": "installs",
+      "updated": null,
+      "note": "关键路径法排进度、算浮动时间、资源平衡、出甘特图与网络图。造价的邻居能力，做进度款和工期索赔时配套用。"
+    },
+    {
+      "id": "afrexai-construction-estimator",
+      "name": "ConstructionEstimatorPro",
+      "source": "skillsmp",
+      "url": "https://skillsmp.com/occupations/construction-and-extraction-occupations",
+      "install": "源仓库 LeoYeAI/openclaw-master-skills",
+      "install_verified": false,
+      "stage": [
+        "决策概算",
+        "招标清单",
+        "施工管控"
+      ],
+      "action": [
+        "组价",
+        "编标"
+      ],
+      "major": [
+        "土建结构",
+        "BIM通用"
+      ],
+      "tech": [],
+      "fit": "海外体系",
+      "heat": 2100,
+      "heat_unit": "stars",
+      "updated": "2026-05-05",
+      "note": "完整估算与成本管理系统：估算、投标提案、成本分解、价值工程、变更单、预算跟踪，触发词含 RSMeans。母仓库 2.1k star，热度最高的一条，但定额体系是海外的。"
+    },
+    {
+      "id": "unit-price-database-manager",
+      "name": "unit-price-database-manager",
+      "source": "skillsmp",
+      "url": "https://skillsmp.com/occupations/construction-and-extraction-occupations",
+      "install": "源仓库 LeoYeAI/openclaw-master-skills",
+      "install_verified": false,
+      "stage": [
+        "指标沉淀"
+      ],
+      "action": [
+        "询价",
+        "组价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "定额RAG",
+        "价格预测"
+      ],
+      "fit": "海外体系",
+      "heat": 2100,
+      "heat_unit": "stars",
+      "updated": "2026-06-29",
+      "note": "管单价库：更新价格、跟踪供应商、套地区系数、留历史记录。做自建材料价格库时可以直接抄它的库表设计思路。"
+    },
+    {
+      "id": "bid-tender-review",
+      "name": "bid-tender-review 投标包审查",
+      "source": "skillsmp",
+      "url": "https://skillsmp.com/occupations/construction-and-extraction-occupations",
+      "install": "源仓库 mohitagw15856/pm-claude-skills",
+      "install_verified": false,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "审核"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [],
+      "fit": "海外体系",
+      "heat": 1200,
+      "heat_unit": "stars",
+      "updated": "2026-07-14",
+      "note": "清标神器思路：查范围缺口、甩责任的排除条款、单价异常红旗、产值表前载取费，出缺口台账+排除风险表+定标建议。逻辑通用，中国清标可直接借。"
+    },
+    {
+      "id": "change-order-writer",
+      "name": "change-order-writer 变更单编写",
+      "source": "skillsmp",
+      "url": "https://skillsmp.com/occupations/construction-and-extraction-occupations",
+      "install": "源仓库 mohitagw15856/pm-claude-skills",
+      "install_verified": false,
+      "stage": [
+        "施工管控"
+      ],
+      "action": [
+        "编标",
+        "组价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [],
+      "fit": "海外体系",
+      "heat": 1200,
+      "heat_unit": "stars",
+      "updated": "2026-07-14",
+      "note": "写站得住的变更单：合同条款依据、范围增量、人材机与管理利润分项报价、工期影响、保留索赔权。对应国内变更签证核量。"
+    },
+    {
+      "id": "claudskills-construction-estimator",
+      "name": "Construction Estimator (ID8Labs)",
+      "source": "claudskills",
+      "url": "https://claudskills.com/skills/construction-estimator",
+      "install": "mkdir -p ~/.workbuddy/skills/construction-estimator && curl -L https://claudskills.com/skills/construction-estimator/SKILL.md -o ~/.workbuddy/skills/construction-estimator/SKILL.md",
+      "install_verified": true,
+      "stage": [
+        "决策概算",
+        "招标清单"
+      ],
+      "action": [
+        "算量",
+        "组价",
+        "编标"
+      ],
+      "major": [
+        "土建结构",
+        "BIM通用"
+      ],
+      "tech": [],
+      "fit": "海外体系",
+      "heat": 0,
+      "heat_unit": "installs",
+      "updated": "2026-05-21",
+      "note": "3599 字的长 SKILL.md：详细估算、材料算量、人工计算、投标准备、价值工程，覆盖住宅与商业。安装命令是页面明示的，可直接用。"
+    },
+    {
+      "id": "claudskills-boq",
+      "name": "BOQ 工程量清单管理",
+      "source": "claudskills",
+      "url": "https://claudskills.com/skills/boq",
+      "install": "mkdir -p ~/.workbuddy/skills/boq && curl -L https://claudskills.com/skills/boq/SKILL.md -o ~/.workbuddy/skills/boq/SKILL.md",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "编标",
+        "组价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "文档解析"
+      ],
+      "fit": "海外体系",
+      "heat": 0,
+      "heat_unit": "installs",
+      "updated": "2026-04-19",
+      "note": "Excel 版 BOQ 生成与管理，五大标准工作分项、材料与人工单价分列自动合价。原文是泰文的泰国口径，只能拿表结构思路。"
+    },
+    {
+      "id": "construction-takeoff",
+      "name": "construction-takeoff PDF 图纸算量",
+      "source": "openskillindex",
+      "url": "https://openskillindex.com/skills/majiayu000-claude-skill-registry-construction-takeoff",
+      "install": "T=$(mktemp -d) && git clone --depth=1 https://github.com/majiayu000/claude-skill-registry \"$T\" && mkdir -p ~/.workbuddy/skills && cp -r \"$T/skills/data/construction-takeoff\" ~/.workbuddy/skills/construction-takeoff && rm -rf \"$T\"",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "算量",
+        "审图"
+      ],
+      "major": [
+        "土建结构",
+        "BIM通用"
+      ],
+      "tech": [
+        "图纸OCR",
+        "文档解析"
+      ],
+      "fit": "海外体系",
+      "heat": 200,
+      "heat_unit": "stars",
+      "updated": "2026-04-19",
+      "note": "LangGraph 编排的 PDF 图纸算量：视觉读图提量、按 CSI 分部归类、算成本、出多表 Excel。单价是佛罗里达 2025 市场价，人工 75 美元/时，价格必须换掉。技术管道值得研究。"
+    },
+    {
+      "id": "open-construction-estimate",
+      "name": "open-construction-estimate",
+      "source": "clawhub",
+      "url": "https://www.toolify.ai/tw/openclaw-skills/open-construction-estimate-4201",
+      "install": "npx clawhub@latest install open-construction-estimate",
+      "install_verified": true,
+      "stage": [
+        "决策概算",
+        "招标清单"
+      ],
+      "action": [
+        "算量",
+        "组价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "文档解析",
+        "定额RAG"
+      ],
+      "fit": "海外体系",
+      "heat": 93,
+      "heat_unit": "installs",
+      "updated": null,
+      "note": "把 IFC 构件语义匹配到 55000+ 标准工作项做自动组价，用 TF-IDF 加 Sentence Transformer 双路匹配，带地区系数，导出 Excel。清单特征到定额子目的匹配算法可直接参考。"
+    },
+    {
+      "id": "builtin-market-gap",
+      "name": "SeaWork 内置市场（造价空白）",
+      "source": "builtin",
+      "url": "内置技能市场检索",
+      "install": "无",
+      "install_verified": true,
+      "stage": [
+        "决策概算",
+        "招标清单",
+        "施工管控",
+        "结算审计",
+        "指标沉淀"
+      ],
+      "action": [
+        "算量",
+        "组价",
+        "审图",
+        "审核",
+        "编标",
+        "询价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [],
+      "fit": "未知",
+      "heat": 0,
+      "heat_unit": "installs",
+      "updated": "2026-08-21",
+      "note": "占位监控项：2026-08-21 实扫，造价/招标/建筑 全部 0 命中，cost 与 construction 命中的 20 条全是金融、电商、生物信息类。内置市场目前没有任何造价技能，重扫时优先复查这里。"
+    },
+    {
+      "id": "ddc-bim-cost-estimation-cwicr",
+      "name": "bim-cost-estimation-cwicr",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单",
+        "决策概算"
+      ],
+      "action": [
+        "组价",
+        "算量"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "定额RAG",
+        "文档解析"
+      ],
+      "fit": "海外体系",
+      "heat": 95,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "从 BIM 模型自动组价，靠 AI 分类加向量搜索匹配 CWICR 库 55719 条工作项。整包命令会装 214 个技能，建议只 copy 需要的子目录。"
+    },
+    {
+      "id": "ddc-cost-estimation-resource",
+      "name": "cost-estimation-resource",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "决策概算",
+        "招标清单"
+      ],
+      "action": [
+        "组价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "定额RAG"
+      ],
+      "fit": "海外体系",
+      "heat": 144,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "资源法算成本：工作项加实物消耗量定额加当期价格，和国内定额组价逻辑同源，方法论最值得对照。"
+    },
+    {
+      "id": "ddc-bim-qto",
+      "name": "bim-qto",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "算量"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "文档解析"
+      ],
+      "fit": "未知",
+      "heat": 124,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "从 BIM/CAD 提量并按类型、楼层、区域分组出 QTO 报告。纯提量不涉定额口径。"
+    },
+    {
+      "id": "ddc-ifc-qto-extraction",
+      "name": "ifc-qto-extraction",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "算量"
+      ],
+      "major": [
+        "BIM通用",
+        "安装机电"
+      ],
+      "tech": [
+        "文档解析"
+      ],
+      "fit": "未知",
+      "heat": 99,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "从 IFC/Revit 提构件数量、面积、体积、长度并分组报告。机电管线按系统提量可用。"
+    },
+    {
+      "id": "ddc-cwicr-takeoff-helper",
+      "name": "cwicr-takeoff-helper",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "算量"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [],
+      "fit": "海外体系",
+      "heat": 100,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "按尺寸算量、套损耗系数、推荐关联工作项。"
+    },
+    {
+      "id": "ddc-cwicr-quantity-matcher",
+      "name": "cwicr-quantity-matcher",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "组价",
+        "算量"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "定额RAG"
+      ],
+      "fit": "海外体系",
+      "heat": 84,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "把工程量映射到成本代码并校验数量，等于清单项到定额子目的匹配层，做匹配引擎时重点参考。"
+    },
+    {
+      "id": "ddc-auto-estimate-generator",
+      "name": "auto-estimate-generator",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "组价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "定额RAG"
+      ],
+      "fit": "海外体系",
+      "heat": 82,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "拿 QTO 数据套定价规则自动出估算，规则引擎写法可借。"
+    },
+    {
+      "id": "ddc-cwicr-overhead-markup",
+      "name": "cwicr-overhead-markup",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "组价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [],
+      "fit": "海外体系",
+      "heat": 76,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "算间接费、现场经费和利润加价。取费基数口径和国内不同，逻辑框架可用。"
+    },
+    {
+      "id": "ddc-labor-rate",
+      "name": "labor-rate",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单",
+        "施工管控"
+      ],
+      "action": [
+        "询价",
+        "组价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "价格预测"
+      ],
+      "fit": "海外体系",
+      "heat": 77,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "算人工费率含间接费、福利和生产率因素，带地区费率库和班组组合。"
+    },
+    {
+      "id": "ddc-cwicr-waste-calculator",
+      "name": "cwicr-waste-calculator",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单",
+        "施工管控"
+      ],
+      "action": [
+        "算量"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [],
+      "fit": "海外体系",
+      "heat": 77,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "算材料损耗：损耗率、切割损失、溢出系数。"
+    },
+    {
+      "id": "ddc-cwicr-bid-analyzer",
+      "name": "cwicr-bid-analyzer",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "审核"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [],
+      "fit": "海外体系",
+      "heat": 78,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "拿基准库比对投标价、揪定价异常、支持评标决策，即清标与不平衡报价识别。"
+    },
+    {
+      "id": "ddc-bid-analysis-comparator",
+      "name": "bid-analysis-comparator",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "审核"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [],
+      "fit": "未知",
+      "heat": 95,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "多家投标横向比对打分、找范围缺口、给推荐意见。"
+    },
+    {
+      "id": "ddc-cwicr-value-engineering",
+      "name": "cwicr-value-engineering",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "决策概算"
+      ],
+      "action": [
+        "组价",
+        "审核"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [],
+      "fit": "海外体系",
+      "heat": 78,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "价值工程：保功能保质量的前提下找替代降本方案，对应限额设计优化。"
+    },
+    {
+      "id": "ddc-change-order-processor",
+      "name": "change-order-processor",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "施工管控"
+      ],
+      "action": [
+        "审核",
+        "组价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [],
+      "fit": "海外体系",
+      "heat": 78,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "变更单全流程：成本、审批、对工期与预算的影响，留审计轨迹。对应变更签证核量。"
+    },
+    {
+      "id": "ddc-payment-application-processor",
+      "name": "payment-application-processor",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "施工管控"
+      ],
+      "action": [
+        "审核",
+        "编标"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [],
+      "fit": "海外体系",
+      "heat": 76,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "进度款申请：校验产值表、算保留金、跟踪开票，出 G702/G703 表。国内进度款审核可借流程，表格要换。"
+    },
+    {
+      "id": "ddc-budget-variance-analyzer",
+      "name": "budget-variance-analyzer",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "施工管控",
+        "指标沉淀"
+      ],
+      "action": [
+        "审核"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [],
+      "fit": "未知",
+      "heat": 82,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "预算与实际偏差分析、超支识别、最终成本预测，即动态成本管控核心表。"
+    },
+    {
+      "id": "ddc-cash-flow-forecaster",
+      "name": "cash-flow-forecaster",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "施工管控"
+      ],
+      "action": [
+        "审核"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "价格预测"
+      ],
+      "fit": "未知",
+      "heat": 78,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "按进度和成本数据预测现金流，出 S 曲线和付款预测。"
+    },
+    {
+      "id": "ddc-contract-clause-extractor",
+      "name": "contract-clause-extractor",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单",
+        "结算审计"
+      ],
+      "action": [
+        "审核"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "文档解析"
+      ],
+      "fit": "未知",
+      "heat": 81,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "提合同关键条款：付款条件、变更程序、争议解决、保修、风险分配。合同商务风险识别直接可用。"
+    },
+    {
+      "id": "ddc-historical-cost-analyzer",
+      "name": "historical-cost-analyzer",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "指标沉淀",
+        "决策概算"
+      ],
+      "action": [
+        "组价",
+        "询价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "价格预测",
+        "定额RAG"
+      ],
+      "fit": "未知",
+      "heat": 75,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "历史成本做基准比对、趋势分析和估算校准，即造价指标库的分析层。"
+    },
+    {
+      "id": "ddc-cwicr-rate-updater",
+      "name": "cwicr-rate-updater",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "指标沉淀"
+      ],
+      "action": [
+        "询价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "价格预测",
+        "定额RAG"
+      ],
+      "fit": "海外体系",
+      "heat": 75,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "用外部市场价更新资源费率、套通胀调整、留费率历史。自建材料库的载价更新可仿。"
+    },
+    {
+      "id": "ddc-cwicr-risk-calculator",
+      "name": "cwicr-risk-calculator",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "决策概算"
+      ],
+      "action": [
+        "组价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "价格预测"
+      ],
+      "fit": "海外体系",
+      "heat": 80,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "风险调整估算：应急费、蒙特卡洛模拟、概率分布。投标报价策略可用。"
+    },
+    {
+      "id": "ddc-dwg-to-excel",
+      "name": "dwg-to-excel",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "审图",
+        "算量"
+      ],
+      "major": [
+        "BIM通用",
+        "安装机电"
+      ],
+      "tech": [
+        "文档解析"
+      ],
+      "fit": "未知",
+      "heat": 258,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "集合内装机量第一：DWG 转 Excel 库，提图层、块、属性和几何，不需要 Autodesk 授权。机电按图层提管线长度的硬工具。"
+    },
+    {
+      "id": "ddc-cad-to-data",
+      "name": "cad-to-data",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "审图",
+        "算量"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "文档解析"
+      ],
+      "fit": "未知",
+      "heat": 238,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "Revit、IFC、DWG、DGN 统一转结构化数据，算量前的数据入口。"
+    },
+    {
+      "id": "ddc-drawing-analyzer",
+      "name": "drawing-analyzer",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "审图"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "图纸OCR",
+        "文档解析"
+      ],
+      "fit": "未知",
+      "heat": 183,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "读施工图提尺寸、注释、图例符号和元数据，支撑算量与设计审查自动化，即 AI 审图底座。"
+    },
+    {
+      "id": "ddc-pdf-to-structured",
+      "name": "pdf-to-structured",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单",
+        "结算审计"
+      ],
+      "action": [
+        "审图",
+        "审核"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "文档解析",
+        "图纸OCR"
+      ],
+      "fit": "未知",
+      "heat": 91,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "施工 PDF 提结构化数据：规格、材料表、进度、报表转 Excel/CSV/JSON，带 OCR 和 pdfplumber。扫描版清单提取可用。"
+    },
+    {
+      "id": "ddc-ifc-data-extraction",
+      "name": "ifc-data-extraction",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "算量",
+        "审图"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "文档解析"
+      ],
+      "fit": "未知",
+      "heat": 123,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "IfcOpenShell 解析 IFC：提工程量、属性、空间关系并导出。"
+    },
+    {
+      "id": "ddc-bim-classification-ai",
+      "name": "bim-classification-ai",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "组价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "Agent开发",
+        "定额RAG"
+      ],
+      "fit": "海外体系",
+      "heat": 79,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "用 AI 把 BIM 构件映射到 UniFormat、MasterFormat 分类码。换成清单编码体系就是自动列项。"
+    },
+    {
+      "id": "ddc-cwicr-data-loader",
+      "name": "cwicr-data-loader",
+      "source": "ddc",
+      "url": "https://claudeskills.info/skills/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction",
+      "install": "npx -y skills add datadrivenconstruction/ddc_skills_for_ai_agents_in_construction --agent claude-code",
+      "install_verified": true,
+      "stage": [
+        "指标沉淀"
+      ],
+      "action": [
+        "组价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "定额RAG",
+        "文档解析"
+      ],
+      "fit": "海外体系",
+      "heat": 75,
+      "heat_unit": "installs",
+      "updated": "2026-02-14",
+      "note": "从 Parquet、Excel、CSV 多格式加载解析成本库，是整套 CWICR 技能的数据底座。自建定额库的加载层可仿。"
+    },
+    {
+      "id": "boq-cleaner",
+      "name": "boq-cleaner 清单计价表清洗合并",
+      "source": "skillhub",
+      "url": "SkillHub 社区技能（本机已装 ~/.workbuddy/skills/boq-cleaner）",
+      "install": "SkillHub 对话式安装 或 网页搜索 boq-cleaner；本机已装于 ~/.workbuddy/skills/",
+      "install_verified": true,
+      "stage": [
+        "招标清单",
+        "结算审计"
+      ],
+      "action": [
+        "算量",
+        "审核"
+      ],
+      "major": [
+        "BIM通用",
+        "安装机电"
+      ],
+      "tech": [
+        "文档解析"
+      ],
+      "fit": "国标2024",
+      "heat": 0,
+      "heat_unit": "installs",
+      "updated": null,
+      "note": "分部分项工程量清单计价表数据清洗与合并：自动识别含'分部分项'的工作表，提取8核心字段(序号/编码/名称/特征/单位/量/单价/合价)，清洗校验并合并多 Excel。国内清单口径。SkillHub 社区源，本机已装。"
+    },
+    {
+      "id": "mihuan-zaojia",
+      "name": "蜜獾造价 mihuan-zaojia",
+      "source": "skillhub",
+      "url": "SkillHub 社区技能（本机已装 ~/.workbuddy/skills/mihuan-zaojia）",
+      "install": "SkillHub 对话式安装 或 网页搜索 蜜獾造价；本机已装",
+      "install_verified": true,
+      "stage": [
+        "招标清单"
+      ],
+      "action": [
+        "组价",
+        "询价"
+      ],
+      "major": [
+        "BIM通用"
+      ],
+      "tech": [
+        "价格预测"
+      ],
+      "fit": "国标2024",
+      "heat": 0,
+      "heat_unit": "installs",
+      "updated": null,
+      "note": "完全市场化报价（不依赖统一定额，纯市场价格组价）：参考区域类似项目报价或市场价智能组价，汇总分部分项/措施费/税金，输出四表清单。需项目特征描述。SkillHub 社区源。"
+    },
+    {
+      "id": "skillhub-shenji-audit-team",
+      "name": "工程造价审计AI助手 @hongnan/shenji-audit-team",
+      "source": "skillhub",
+      "url": "https://skillhub.cn/skills/hongnan/shenji-audit-team",
+      "install": "skillhub install @hongnan/shenji-audit-team（或复制页面提示词对话安装）",
+      "install_verified": true,
+      "stage": [
+        "招标清单",
+        "结算审计",
+        "指标沉淀",
+        "施工管控"
+      ],
+      "action": [
+        "审核",
+        "组价",
+        "算量",
+        "询价"
+      ],
+      "major": [
+        "BIM通用",
+        "安装机电",
+        "土建结构",
+        "市政交通",
+        "装饰园林"
+      ],
+      "tech": [
+        "定额RAG",
+        "文档解析"
+      ],
+      "fit": "国标2024",
+      "heat": 1400,
+      "heat_unit": "installs",
+      "updated": "2026-08-18",
+      "note": "SkillHub 商店技能（贵州虹楠网络科技/科恩实验室，评分4.6/5，1.4千次下载，v1.2.1，3天前更新）。含结算清/审计明/索赔通/清单准/指标衡5角色，覆盖工程量清单计价、竣工结算审核、造价审计、工程索赔、指标库、全过程造价控制。国内口径。"
+    },
+    {
+      "id": "skillhub-zjagent",
+      "name": "造价师智能体框架 @user_23ecf243/zjagent",
+      "source": "skillhub",
+      "url": "https://skillhub.cn/skills/user_23ecf243/zjagent",
+      "install": "skillhub install @user_23ecf243/zjagent（或复制页面提示词对话安装：请根据 https://skillhub.cn/install/skillhub.md,安装 @user_23ecf243/zjagent）",
+      "install_verified": true,
+      "stage": [
+        "决策概算",
+        "招标清单",
+        "施工管控",
+        "结算审计",
+        "指标沉淀"
+      ],
+      "action": [
+        "算量",
+        "组价",
+        "审核",
+        "编标",
+        "询价"
+      ],
+      "major": [
+        "安装机电",
+        "土建结构",
+        "市政交通",
+        "装饰园林",
+        "BIM通用"
+      ],
+      "tech": [
+        "定额RAG",
+        "文档解析",
+        "Agent开发"
+      ],
+      "fit": "国标2024",
+      "heat": 0,
+      "heat_unit": "installs",
+      "updated": "2026-08-17",
+      "note": "SkillHub 社区技能（作者 user_23ecf243，v1.3.0，4天前更新）。通用造价师智能体框架：不预装数据、实时缺口检测、三铁律(出处可溯/拿不准就停/过程留痕)、六类资产库(SQLite 落地)、v1.3.0 新增清单清洗(9列标准化+单位红线校验)。教用户建自己的造价知识资产，首个垂直切片是机电安装，框架适配全专业。国内口径。"
+    }
+  ]
+}

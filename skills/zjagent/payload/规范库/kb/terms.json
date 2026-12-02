@@ -1,0 +1,278 @@
+[
+ {
+  "no": "3.1.1",
+  "name": "投资估算",
+  "definition": "of  Investment",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.1.2",
+  "name": "生产能力指数法",
+  "definition": "of   Productivity   Index",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.1.3",
+  "name": "系数估算法 Coefficient",
+  "definition": "Method",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.1.4",
+  "name": "指标估算法",
+  "definition": "Estimation   Method",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.1.5",
+  "name": "流动资金分项详细估算法",
+  "definition": "Estimation  Meth- od of Working Capital",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.1.6",
+  "name": "流动资金的扩大指标估算法",
+  "definition": "Index Expansion Estimation Method of Working Capital",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.2.1",
+  "name": "设计概算",
+  "definition": "Estimate  at  Design   Stage",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.2.2",
+  "name": "总概算",
+  "definition": "Budget   Estimate",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.2.3",
+  "name": "单项工程综合概算",
+  "definition": "General Budget Estimate of Sectional",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.2.4",
+  "name": "单位工程概算",
+  "definition": "Estimate    of  Unit   Work",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.2.5",
+  "name": "概算定额法",
+  "definition": "of  Budget   Estimate 利用概算定额编制单位工程概算的方法。",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.2.6",
+  "name": "概算指标法",
+  "definition": "Index Method of Budget Estimate 利用概算指标编制单位工程概算的方法。",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.2.7",
+  "name": "类似工程预算法",
+  "definition": "Estimate  Method",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.2.8",
+  "name": "施工图预算",
+  "definition": "Drawing    Budget",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.3.1",
+  "name": "招标控制价",
+  "definition": "Sum  Limit",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.3.2",
+  "name": "投标价",
+  "definition": "Sum",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.3.3",
+  "name": "标底",
+  "definition": "Bid Price",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.3.4",
+  "name": "签约合同价",
+  "definition": "Price",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.3.5",
+  "name": "不平衡报价",
+  "definition": "Bidding",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.3.6",
+  "name": "总价合同",
+  "definition": "Sum   Contract",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.3.7",
+  "name": "单 价 合 同",
+  "definition": "Price   Contract",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.4.1",
+  "name": "工程预付款",
+  "definition": "Payment",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.4.2",
+  "name": "工程进度款",
+  "definition": "Payment",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.4.3",
+  "name": "工程计量",
+  "definition": "of   Quantities",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.4.4",
+  "name": "工程变更",
+  "definition": "of  Works",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.4.5",
+  "name": "工程索赔",
+  "definition": "Claim",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.4.6",
+  "name": "工期索赔",
+  "definition": "for  Extension  of Time",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.4.8",
+  "name": "现场签证",
+  "definition": "Instruction",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.4.9",
+  "name": "工程结算",
+  "definition": "Settlement",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.4.10",
+  "name": "竣工结算",
+  "definition": "at  Completion",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.4.11",
+  "name": "质量保证金",
+  "definition": "Money",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.4.12",
+  "name": "投资偏差",
+  "definition": "Variance  of  Investment",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.4.13",
+  "name": "进度偏差",
+  "definition": "Variance   of   Project",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "2.2.17",
+  "name": "2.2.14 2.213",
+  "definition": "2.3.16 2.2.15 2.2.16 3.3.8",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "2.2.26",
+  "name": "2.2.10",
+  "definition": "2.2.8   2.2.48 3.4.10  2.1.26",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "2.231",
+  "name": "2.3.4",
+  "definition": "2.2.21 2.2.38 3.1.6  3.1.5",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "2.2.57",
+  "name": "2.3.3",
+  "definition": "3.3.4",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "2.2.18",
+  "name": "2.2.19 2.3.17 3.2.8",
+  "definition": "2.2.40",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.4.11",
+  "name": "2.2.41",
+  "definition": "2.2.58 2.1.15 3.2.2",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "2.1.26",
+  "name": "2.2.53",
+  "definition": "2.2.58",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "2.3.14",
+  "name": "2.2.44 2.1.4",
+  "definition": "2.2.32 3.3.2   2.1.12",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "2.1.21",
+  "name": "2.2.10",
+  "definition": "2.2.30 2.24",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "3.4.12",
+  "name": "2.2.7",
+  "definition": "2.2.52",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "2.2.19",
+  "name": "2.2.18 2.3.17 2.1.15 2.3.16 2.2.13 2.217",
+  "definition": "3.4.3",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "2.2.21",
+  "name": "3.4.13 3.4.2",
+  "definition": "2.1.2",
+  "doc": "GBT50875-2013"
+ },
+ {
+  "no": "2.2.2",
+  "name": "2.260",
+  "definition": "2.2.59",
+  "doc": "GBT50875-2013"
+ }
+]
